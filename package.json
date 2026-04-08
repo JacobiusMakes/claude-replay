@@ -1,0 +1,11 @@
+{
+  "name": "claude-replay",
+  "version": "1.0.0",
+  "description": "Beautiful HTML transcript viewer for Claude Code sessions — review and share your conversations",
+  "type": "module",
+  "bin": { "claude-replay": "./bin/cli.js" },
+  "keywords": ["claude", "claude-code", "replay", "transcript", "viewer", "html", "session"],
+  "author": "JacobiusMakes",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/JacobiusMakes/claude-replay" }
+}
